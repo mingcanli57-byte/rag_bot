@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+.venv/
+env/
+venv/
+xenv/
+
+# Environment variables
+.env
+*.env
+
+# Embeddings / Vector DB
+.embeddings/
+qdrant_storage/
+
+# VSCode settings
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
